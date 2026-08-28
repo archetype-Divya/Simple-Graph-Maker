@@ -158,4 +158,3 @@ The **Simple Graph Maker** is a hands-on project focused on making basic data vi
 By combining **Python, Tkinter, and Matplotlib**, the application allows users to enter data, generate different types of graphs, apply basic customization, and save their visualizations as PNG files without needing to write plotting code themselves.
 
 The project also served as practical experience in GUI development, data visualization, input validation, and AI-assisted software development, while providing a foundation for adding more advanced data-handling and visualization features in the future.
-# Simple-Graph-Maker
