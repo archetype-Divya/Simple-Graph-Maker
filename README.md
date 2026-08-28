@@ -76,7 +76,7 @@ The application processes the input and uses the appropriate Matplotlib function
 
 After generating the graph, users can apply the available basic customization options and save the resulting visualization as a PNG image.
 
-### Note: ### The current version is run locally by executing the Python source code.
+### Note: The current version is run locally by executing the Python source code.
 
 ## Project Structure
 
